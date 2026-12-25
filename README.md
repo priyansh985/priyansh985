@@ -1,4 +1,4 @@
-<a href="https://priyansh985.github.io/priyansh985/"><img src="./docs/opening.gif" width="100%" alt="Priyansh Jain · Independent ML researcher · Play the opening film" /></a>
+<a href="https://priyansh985.github.io/priyansh985/"><img src="https://priyansh985.github.io/priyansh985/opening.gif" width="100%" alt="Priyansh Jain · Independent ML researcher · Play the opening film" /></a>
 
 **What should an agent forget?**
 
