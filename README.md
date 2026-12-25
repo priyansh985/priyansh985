@@ -1,19 +1,20 @@
+<a href="https://priyansh985.github.io/priyansh985/"><img src="./docs/opening.gif" width="100%" alt="Priyansh Jain · Independent ML researcher · Play the opening film" /></a>
+
+**What should an agent forget?**
+
+I study how language models reason, how agents decide which memories to trust, and how to run them efficiently on a single device.
+
+[Watch the opening](https://priyansh985.github.io/priyansh985/) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/developerpriyansh)
+
+<img src="./assets/ledger.jpg" alt="Public contributions" width="100%" />
 <picture>
-  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/priyansh985/priyansh985/43074a9920c06b78abd481fe50c958f1e84eabdf/assets/horizon-mobile.svg" />
-  <img width="100%" alt="Priyansh Jain · Independent ML researcher" src="https://raw.githubusercontent.com/priyansh985/priyansh985/43074a9920c06b78abd481fe50c958f1e84eabdf/assets/horizon.svg" />
+  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/priyansh985/priyansh985/profile-calendar/calendar-mobile.svg" />
+  <img src="https://raw.githubusercontent.com/priyansh985/priyansh985/profile-calendar/calendar.svg" alt="GitHub contributions, active days and best day over the past year" width="100%" />
 </picture>
 
-I study **language model architectures**, **reasoning**, and **agent memory**. I’m especially interested in how much a model can do on a single device and how to tell when an agent should question what it remembers.
-
-[Connect on LinkedIn](https://www.linkedin.com/in/developerpriyansh)
-
-## GitHub contributions
-
-<img width="100%" src="https://raw.githubusercontent.com/priyansh985/priyansh985/profile-calendar/calendar.svg" alt="My public contributions, active days and highest daily count over the past year" />
-
-## Languages, frameworks & tools
-
 <picture>
-  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/priyansh985/priyansh985/main/assets/skills/technology-mobile.svg" />
-  <img width="100%" alt="PyTorch, Hugging Face, scikit-learn, OpenCV, CUDA, Ollama, OpenAI, Anthropic · Python, C++, C#, JavaScript, TypeScript, Dart, HTML5, CSS · NumPy, pandas, Jupyter, Matplotlib, Seaborn, Streamlit, D3.js, Three.js · React, Node.js, Vite, Tailwind CSS, Flutter, GSAP, Socket.IO, Android · FastAPI, Flask, Pydantic, PostgreSQL, Jinja, YAML, JSON, Markdown · Git, GitHub, GH Actions, Docker, Linux, pytest, Ruff, uv · Replit, iOS, Kotlin, Swift, Gradle, Ubuntu, Bash, Postman" src="https://raw.githubusercontent.com/priyansh985/priyansh985/main/assets/skills/technology.svg" />
+  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/priyansh985/priyansh985/main/assets/tools-mobile.jpg" />
+  <img src="./assets/tools.jpg" width="100%" alt="PyTorch, Hugging Face, scikit-learn, OpenCV, CUDA, Ollama, OpenAI, Anthropic · Python, C++, C#, JavaScript, TypeScript, Dart, HTML5, CSS · NumPy, pandas, Jupyter, Matplotlib, Seaborn, Streamlit, D3.js, Three.js · React, Node.js, Vite, Tailwind CSS, Flutter, GSAP, Socket.IO, Android · FastAPI, Flask, Pydantic, PostgreSQL, Jinja, YAML, JSON, Markdown · Git, GitHub, GH Actions, Docker, Linux, pytest, Ruff, uv · Replit, iOS, Kotlin, Swift, Gradle, Ubuntu, Bash, Postman" />
 </picture>
+
+<img src="./assets/signature.jpg" width="100%" alt="Priyansh Jain" />
