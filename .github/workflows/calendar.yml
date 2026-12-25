@@ -31,12 +31,14 @@ jobs:
           if ! gh api "$repo/git/ref/heads/$branch" --silent 2>/dev/null; then
             gh api "$repo/git/refs" -f ref="refs/heads/$branch" -f sha="$GITHUB_SHA" --silent
           fi
-          sha=$(gh api "$repo/contents/calendar.svg?ref=$branch" --jq .sha 2>/dev/null || true)
-          args=()
-          if [[ "$sha" =~ ^[0-9a-f]{40}$ ]]; then
-            if [[ "$sha" == "$(git hash-object calendar.svg)" ]]; then exit 0; fi
-            args=(-f "sha=$sha")
-          fi
-          gh api --method PUT "$repo/contents/calendar.svg" -f branch="$branch" \
-            -f message="Refresh the public contribution calendar" \
-            -f content="$(base64 -w0 calendar.svg)" "${args[@]}" --silent
+          for image in calendar.svg calendar-mobile.svg; do
+            sha=$(gh api "$repo/contents/$image?ref=$branch" --jq .sha 2>/dev/null || true)
+            args=()
+            if [[ "$sha" =~ ^[0-9a-f]{40}$ ]]; then
+              if [[ "$sha" == "$(git hash-object "$image")" ]]; then continue; fi
+              args=(-f "sha=$sha")
+            fi
+            gh api --method PUT "$repo/contents/$image" -f branch="$branch" \
+              -f message="Refresh the public contribution calendar" \
+              -f content="$(base64 -w0 "$image")" "${args[@]}" --silent
+          done
